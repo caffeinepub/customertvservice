@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the Home page as the default route.",
+  "frontend/src/pages/Home.tsx": "Home page component that composes the complete landing page with header, hero, services, contact sections, and footer.",
+  "frontend/src/components/Header.tsx": "Fixed header component displaying the business name, logo icon, and call-now button with neon styling.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with background image, animated grid overlay, logo, business name, and prominent phone number CTA with neon effects.",
+  "frontend/src/components/ServicesSection.tsx": "Services grid displaying 6 TV repair services with icons, titles, descriptions, and hover effects with neon glow.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with large phone number CTA, business hours, and service area information in a neon-styled card.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for future React Query hooks when backend functionality is added.",
+  "frontend/src/index.css": "Global styles with blue/black/neon color theme using OKLCH, neon glow effects, text shadows, and animated grid pattern utilities.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with neon color palette (blue, cyan, purple), custom shadows, glow animations, and Inter font family."
+}

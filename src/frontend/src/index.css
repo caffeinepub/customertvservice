@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Black and Blue Base Colors */
+        --background: 0.05 0 0;  /* Near black */
+        --foreground: 0.98 0 0;  /* Near white */
+        --card: 0.12 0 0;  /* Dark gray */
+        --card-foreground: 0.98 0 0;
+        --popover: 0.12 0 0;
+        --popover-foreground: 0.98 0 0;
+        
+        /* Neon Blue Primary */
+        --primary: 0.65 0.25 250;  /* Electric blue */
+        --primary-foreground: 0.05 0 0;
+        
+        /* Neon Cyan Secondary */
+        --secondary: 0.75 0.20 195;  /* Bright cyan */
+        --secondary-foreground: 0.05 0 0;
+        
+        --muted: 0.25 0 0;
+        --muted-foreground: 0.60 0 0;
+        --accent: 0.70 0.22 210;  /* Neon accent */
+        --accent-foreground: 0.05 0 0;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        
+        --border: 0.20 0 0;
+        --input: 0.20 0 0;
+        --ring: 0.65 0.25 250;
+        
+        /* Neon Colors */
+        --neon-blue: 0.65 0.25 250;
+        --neon-cyan: 0.80 0.25 195;
+        --neon-purple: 0.60 0.25 280;
+        
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+        
+        --sidebar: 0.12 0 0;
+        --sidebar-foreground: 0.98 0 0;
+        --sidebar-primary: 0.65 0.25 250;
+        --sidebar-primary-foreground: 0.05 0 0;
+        --sidebar-accent: 0.20 0 0;
+        --sidebar-accent-foreground: 0.98 0 0;
+        --sidebar-border: 0.20 0 0;
+        --sidebar-ring: 0.65 0.25 250;
+    }
+
+    .dark {
+        --background: 0.05 0 0;
+        --foreground: 0.98 0 0;
+        --card: 0.12 0 0;
+        --card-foreground: 0.98 0 0;
+        --popover: 0.15 0 0;
+        --popover-foreground: 0.98 0 0;
+        --primary: 0.65 0.25 250;
+        --primary-foreground: 0.05 0 0;
+        --secondary: 0.75 0.20 195;
+        --secondary-foreground: 0.05 0 0;
+        --muted: 0.25 0 0;
+        --muted-foreground: 0.60 0 0;
+        --accent: 0.70 0.22 210;
+        --accent-foreground: 0.05 0 0;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.05 0 0;
+        --border: 0.20 0 0;
+        --input: 0.20 0 0;
+        --ring: 0.65 0.25 250;
+        --sidebar: 0.12 0 0;
+        --sidebar-foreground: 0.98 0 0;
+        --sidebar-primary: 0.65 0.25 250;
+        --sidebar-primary-foreground: 0.05 0 0;
+        --sidebar-accent: 0.20 0 0;
+        --sidebar-accent-foreground: 0.98 0 0;
+        --sidebar-border: 0.20 0 0;
+        --sidebar-ring: 0.65 0.25 250;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    }
+}
+
+@layer utilities {
+    /* Neon Glow Effects */
+    .neon-glow {
+        box-shadow: 
+            0 0 10px oklch(var(--neon-cyan) / 0.3),
+            0 0 20px oklch(var(--neon-cyan) / 0.2),
+            0 0 30px oklch(var(--neon-blue) / 0.1);
+    }
+    
+    .neon-glow-strong {
+        box-shadow: 
+            0 0 15px oklch(var(--neon-cyan) / 0.5),
+            0 0 30px oklch(var(--neon-cyan) / 0.3),
+            0 0 45px oklch(var(--neon-blue) / 0.2),
+            0 0 60px oklch(var(--neon-blue) / 0.1);
+    }
+    
+    .neon-text {
+        text-shadow: 
+            0 0 10px oklch(var(--neon-cyan) / 0.5),
+            0 0 20px oklch(var(--neon-cyan) / 0.3),
+            0 0 30px oklch(var(--neon-blue) / 0.2);
+    }
+    
+    .neon-text-strong {
+        text-shadow: 
+            0 0 15px oklch(var(--neon-cyan) / 0.8),
+            0 0 30px oklch(var(--neon-cyan) / 0.5),
+            0 0 45px oklch(var(--neon-blue) / 0.3),
+            0 0 60px oklch(var(--neon-blue) / 0.2);
+    }
+    
+    /* Grid Pattern Background */
+    .bg-grid-pattern {
+        background-image: 
+            linear-gradient(oklch(var(--neon-blue) / 0.1) 1px, transparent 1px),
+            linear-gradient(90deg, oklch(var(--neon-blue) / 0.1) 1px, transparent 1px);
+        background-size: 50px 50px;
+        animation: grid-move 20s linear infinite;
+    }
+    
+    @keyframes grid-move {
+        0% {
+            background-position: 0 0;
+        }
+        100% {
+            background-position: 50px 50px;
+        }
+    }
+    
+    /* Service Card Hover Effect */
+    .service-card:hover {
+        box-shadow: 
+            0 0 20px oklch(var(--neon-cyan) / 0.2),
+            0 0 40px oklch(var(--neon-blue) / 0.1);
+    }
+    
+    /* Custom Colors */
+    .text-neon-blue {
+        color: oklch(var(--neon-blue));
+    }
+    
+    .text-neon-cyan {
+        color: oklch(var(--neon-cyan));
+    }
+    
+    .bg-neon-blue {
+        background-color: oklch(var(--neon-blue));
+    }
+    
+    .bg-neon-cyan {
+        background-color: oklch(var(--neon-cyan));
+    }
+    
+    .border-neon-blue {
+        border-color: oklch(var(--neon-blue));
+    }
+    
+    .border-neon-cyan {
+        border-color: oklch(var(--neon-cyan));
+    }
+    
+    .fill-neon-cyan {
+        fill: oklch(var(--neon-cyan));
+    }
+}

@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report documenting four implemented features: landing page with business info, blue/black/neon color theme, services section, and contact section with phone number.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing their purpose and functionality.",
+  "frontend/index.css": "Tailwind CSS base styles with CSS custom properties defining color variables in OKLCH format for light and dark themes.",
+  "frontend/index.html": "HTML entry point with root div and module script loading main.tsx for the customertvservice app.",
+  "frontend/src/App.tsx": "Root React component that renders the Home page and imports global CSS styles.",
+  "frontend/src/components/ContactSection.tsx": "Contact section component displaying phone number CTA (828-282-5643), business hours, and service area with neon-styled card and glow effects.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and caffeine.ai attribution link with UTM tracking parameters.",
+  "frontend/src/components/Header.tsx": "Fixed header with Customer TV Service branding, TV icon logo, and call-now button with neon styling.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with background image, animated grid overlay, logo, business name, phone CTA (828-282-5643), and feature pills with neon effects.",
+  "frontend/src/components/ServicesSection.tsx": "Services grid displaying six TV repair services (screen repair, audio, connectivity, power, remote, smart TV) with icons and hover effects.",
+  "frontend/src/hooks/useActor.ts": "React hook managing backend actor creation with Internet Identity authentication, query caching, and automatic invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and provider for Internet Identity authentication on ICP, managing login state, identity persistence, and AuthClient integration with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for future React Query hooks when backend functionality is added.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a dark theme with neon blue/cyan accents, including utility classes for neon glow effects and grid patterns.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient and InternetIdentityProvider wrappers around the main App component.",
+  "frontend/src/pages/Home.tsx": "Home page component that composes Header, HeroSection, ServicesSection, ContactSection, and Footer components into a single landing page layout.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom OKLCH color system, neon color variants, custom shadows, border radius variables, and animation keyframes.",
+  "project_state.json": "Project metadata tracking the TV repair service website features including contact number 8282825643, blue/black/neon theme, and completed landing page, services, and contact sections."
+}

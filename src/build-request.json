@@ -1,0 +1,98 @@
+{
+  "kind": "build_request",
+  "title": "Create TV repair service website with contact information and blue/black/neon theme",
+  "projectName": "Customer TV Service",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a landing page for Customer TV Service displaying the business name, contact number 8282825643, and service description for TV repair",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "customertvservice make a website for tv repair by the given name number will be 8282825643"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Business name 'Customer TV Service' is prominently displayed",
+        "Contact number 8282825643 is visible and clickable (tel: link)",
+        "Clear description of TV repair services is present"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a blue, black, and neon color theme throughout the website with neon accents on interactive elements",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "theme will be blue black and neon"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary colors use blue and black as base",
+        "Neon highlights (bright cyan, electric blue, or neon green) are used for accents",
+        "Interactive elements (buttons, links, hover states) feature neon glow effects",
+        "Theme is consistently applied across all pages and components"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a services section listing common TV repair services offered (e.g., screen repair, audio issues, connectivity problems)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "tv repair"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services section displays at least 4-6 common TV repair services",
+        "Each service has a brief description",
+        "Section follows the blue/black/neon theme"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a contact section with the phone number 8282825643 and a call-to-action button",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "number will be 8282825643"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section includes phone number 8282825643",
+        "Call-to-action button with neon styling links to tel:8282825643",
+        "Section is easily accessible from the landing page"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only blue, black, and neon colors as specified by the user",
+    "Contact number must be exactly 8282825643"
+  ],
+  "nonGoals": [
+    "Online booking system",
+    "Payment processing",
+    "Customer account creation",
+    "Real-time chat support"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Neon-style TV repair logo with blue and black color scheme featuring a television with electric accents (logo.dim_256x256.png)",
+      "Hero background image with dark theme and subtle neon grid pattern (hero-bg.dim_1920x1080.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-landing-page-for-customer-tv-service-displaying-the-business-name-contact-number-8282825643-and-service-description-for-tv-repair",
+      "featureTitle": "Create a landing page for Customer TV Service displaying the business name, contact number 8282825643, and service description for TV repair",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-blue-black-and-neon-color-theme-throughout-the-website-with-neon-accents-on-interactive-elements",
+      "featureTitle": "Implement a blue, black, and neon color theme throughout the website with neon accents on interactive elements",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-services-section-listing-common-tv-repair-services-offered-e-g-screen-repair-audio-issues-connectivity-problems",
+      "featureTitle": "Create a services section listing common TV repair services offered (e.g., screen repair, audio issues, connectivity problems)",
+      "files": [
+        "frontend/src/components/ServicesSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-contact-section-with-the-phone-number-8282825643-and-a-call-to-action-button",
+      "featureTitle": "Add a contact section with the phone number 8282825643 and a call-to-action button",
+      "files": [
+        "frontend/src/components/ContactSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
